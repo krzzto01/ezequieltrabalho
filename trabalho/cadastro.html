@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abrir conta | Banco XP</title>
+ 
+    <link rel="stylesheet" href="login.css">
+<link rel="stylesheet" href="cadastro.css">
+</head>
+ 
+<body>
+ 
+    <div id="painel">
+ 
+        <h2>Abrir conta</h2>
+ 
+        <form id="formCadastro">
+ 
+      
+<fieldset>
+<legend>Dados pessoais</legend>
+ 
+                <label for="nome">Nome completo:</label>
+<input type="text" id="nome" required>
+ 
+                <label for="cpf">CPF:</label>
+<input type="text" id="cpf" required>
+ 
+                <label for="email">E-mail:</label>
+<input type="email" id="email" required>
+ 
+                <label for="telefone">Telefone:</label>
+<input type="tel" id="telefone" required>
+</fieldset>
+ 
+        
+<fieldset>
+<legend>Endereço</legend>
+ 
+                <label for="cep">CEP:</label>
+<input type="text" id="cep" maxlength="9" required>
+ 
+                <label for="logradouro">Logradouro:</label>
+<input type="text" id="logradouro" required>
+ 
+                <label for="numero">Número:</label>
+<input type="text" id="numero" required>
+ 
+                <label for="cidade">Cidade:</label>
+<input type="text" id="cidade" required>
+ 
+                <label for="uf">UF:</label>
+<input type="text" id="uf" maxlength="2" required>
+</fieldset>
+ 
+
+<legend>Acesso</legend>
+ 
+                <label for="agencia">Agência:</label>
+<select id="agencia" required>
+<option value="">Carregando agências...</option>
+</select>
+ 
+                <label for="senha">Senha:</label>
+<input type="password" id="senha" minlength="8" required>
+ 
+                <label for="confirmarSenha">Confirmar senha:</label>
+<input type="password" id="confirmarSenha" minlength="8" required>
+</fieldset>
+ 
+
+<div class="termos">
+<input type="checkbox" id="termos" required>
+<label for="termos">
+                    Li e aceito os termos e a política de privacidade.
+</label>
+</div>
+ 
+            <span id="mensagem"></span>
+ 
+            <button type="submit">Abrir minha conta</button>
+ 
+        </form>
+ 
+        <p>
+            Já tem conta?
+<a href="login.html">Já tenho conta</a>
+</p>
+ 
+
+<div id="resultado" hidden>
+ 
+            <h2>Conta criada com sucesso!</h2>
+ 
+            <p>Agência:</p>
+<strong id="resultadoAgencia"></strong>
+ 
+            <p>Número da conta:</p>
+<strong id="resultadoConta"></strong>
+ 
+            <p>Sua senha de acesso:</p>
+<strong id="resultadoSenha"></strong>
+ 
+            <p>
+                Anote agora. Esta senha não será exibida novamente.
+</p>
+ 
+            <button type="button" onclick="window.location.href='login.html'">
+                Já anotei, ir para o login
+</button>
+ 
+        </div>
+ 
+    </div>
+ 
+    <script src="cadastro.js"></script>
+ 
+</body>
+</html>

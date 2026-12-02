@@ -1,3 +1,6 @@
+-- codigo kaynã e kauan
+
+
 CREATE TABLE login (
     id_sessao SERIAL PRIMARY KEY,
     id_cliente INT NOT NULL,
