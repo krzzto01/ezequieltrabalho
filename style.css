@@ -1,0 +1,29 @@
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+#painel {
+    background-color: rgb(101, 150, 179);
+    text-align: center;
+    border: 1px solid black;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 20px 50px rgba(94, 91, 91, 0.822);
+}
+input {
+    background-color: grey;
+    border-radius: 15px;
+
+}
+input::placeholder {
+    color: rgb(184, 184, 184);
+}
+
+button {
+    width: 80PX;
+}
